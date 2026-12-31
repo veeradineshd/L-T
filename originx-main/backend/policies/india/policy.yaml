@@ -1,0 +1,5 @@
+# Illustrative sample. Not legal advice.
+require_ai_disclosure: true
+require_consent: true
+block_similarity: 0.9
+max_ai_likelihood: 0.8

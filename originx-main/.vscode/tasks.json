@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "OriginX: Setup",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File .\\setup_originx.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "OriginX: Start All",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File .\\start_originx.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "OriginX: Stop All",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File .\\stop_originx.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "OriginX: Backend Tests (pytest)",
+      "type": "shell",
+      "command": ".\\backend\\.venv\\Scripts\\python.exe -m pytest -q",
+      "options": { "cwd": "${workspaceFolder}\\backend" },
+      "problemMatcher": []
+    },
+    {
+      "label": "OriginX: Frontend Build",
+      "type": "shell",
+      "command": "npm run build",
+      "problemMatcher": []
+    }
+  ]
+}

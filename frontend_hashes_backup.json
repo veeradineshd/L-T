@@ -1,0 +1,13 @@
+{
+  "src\\api.js": "22b95b9ff38329b6a6209aa8b5e7170eb7825330fc2563c835455b5ad7c5e4b8",
+  "src\\dashboard.jsx": "9b2d5c6fb1f5a2cee71ba20516255eb4eb6dc1254bb66a51d8232bbd33127453",
+  "src\\data.js": "bc850f1641d631f4ae2edbb299eaf9798c675c1e0a79c4326eb5e772f8848bf5",
+  "src\\fx.jsx": "e320bc35484af267ac407501c18fe607a07a4ffbc5a4874d5683d1379e6b72e7",
+  "src\\index.css": "aebd9b7bd19454113be48a0e8e23d8380c5b110869192e71faaee5c91c4baea0",
+  "src\\main.jsx": "b83c1cb2a08c13b9a7d6da1311d93ad832b6fe19cf8d193bcdd3b24ec7d7c702",
+  "src\\pages.jsx": "2e3bedbd21b8f7bdb7403f409e0d27a890a3539e4b120b7d81b702faddcfdfb8",
+  "src\\ui.jsx": "b8659fa12b361ed918e581d71825c73b772e02465399599fc289b9e60d78a744",
+  "index.html": "fc9ab71e737244998d4ad2fb22c5c0a58d93ac842dc0c2f24cd2739355444959",
+  "package.json": "0fe627fc8b0aa0135b2b4d006941db0790f65f16309fd03fa849a39bb9328cd4",
+  "vite.config.js": "23b66f7f7915c3c7e1b16cdbd279f0f3553d95ae47fa3ced7a212c8b125dcc6a"
+}

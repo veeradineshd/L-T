@@ -1,0 +1,29 @@
+@import "tailwindcss";
+:root{--bg:#f6f8fc;--panel:#ffffffd9;--line:#0f172a14;--ink:#0f172a;--mute:#64748b;--blue:#4f46e5;--on:#fff;--coral:#6366f1;--teal:#0ea5e9;--go:#10b981;--flag:#f59e0b;--block:#ef4444}
+.dark{--bg:#0b1120;--panel:#111827cc;--line:#94a3b824;--ink:#f1f5f9;--mute:#94a3b8;--blue:#6366f1;--on:#fff;--go:#34d399;--flag:#fbbf24;--block:#f87171}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Instrument Sans',system-ui,sans-serif;transition:background .4s}
+.login-shell{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr;background:#eef2f1 url('/Pastel Aurora Wave Background.png') center/cover no-repeat;overflow:hidden}
+.login-shell::before,.login-shell::after{display:none}
+.login-media,.login-form{position:relative;z-index:1}
+.login-form{background:#ffffffb8;border:1px solid #ffffffa8;border-radius:28px;box-shadow:0 20px 60px #5960a220}
+.login-video-halo{opacity:.52;filter:blur(36px) saturate(1.15);transform:scale(1.12);-webkit-mask-image:radial-gradient(ellipse 48% 46% at center,#000 45%,transparent 98%);mask-image:radial-gradient(ellipse 48% 46% at center,#000 45%,transparent 98%)}
+.login-video{opacity:.98;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 6%,#000 14%,#000 86%,rgba(0,0,0,.55) 94%,transparent 100%),linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.55) 7%,#000 16%,#000 84%,rgba(0,0,0,.55) 93%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 6%,#000 14%,#000 86%,rgba(0,0,0,.55) 94%,transparent 100%),linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.55) 7%,#000 16%,#000 84%,rgba(0,0,0,.55) 93%,transparent 100%);mask-composite:intersect;animation:login-video-fade 6s ease-in-out infinite alternate}
+@keyframes login-video-fade{from{opacity:.92}to{opacity:1}}
+@media (min-width:1024px){.login-shell{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+h1,h2,.display{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.025em}
+h1{font-size:clamp(2.2rem,5vw,4rem)!important;line-height:1}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;width:48vmax;height:48vmax;border-radius:50%;filter:blur(90px);opacity:.18;background:var(--coral);top:-18vmax;right:-10vmax;animation:drift 18s ease-in-out infinite alternate}
+.aurora i+i{background:var(--teal);top:auto;right:auto;bottom:-22vmax;left:-12vmax;animation-delay:-9s}
+@keyframes drift{to{transform:translate(-14vmax,16vmax) scale(1.25)}}
+@layer components{
+.card{background:var(--panel);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:24px;padding:1.3rem;min-width:0;box-shadow:0 1px 3px #0f172a0a,0 10px 30px #0f172a08;background-image:radial-gradient(320px at var(--x,-400px) var(--y,-400px),#6366f11a,transparent)}
+a.card{display:block;transition:transform .2s}a.card:hover{transform:translateY(-4px) rotate(-.4deg)}
+.btn{background:var(--blue);color:var(--on);border-radius:99px;padding:.6rem 1.2rem;font-weight:700;cursor:pointer;transition:transform .15s}.btn:hover{transform:scale(1.05)}
+.ghost{border:1.5px solid var(--ink);border-radius:99px;padding:.45rem 1rem;cursor:pointer}
+.field{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:.65rem .9rem;width:100%}
+}
+.page{animation:in .45s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{opacity:0;transform:translateY(24px)}}
+.scan{position:relative;overflow:hidden}.scan:after{content:"";position:absolute;left:0;right:0;height:3px;background:var(--coral);box-shadow:0 0 24px 8px var(--coral);animation:s 1.6s linear infinite}
+@keyframes s{from{top:0}to{top:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

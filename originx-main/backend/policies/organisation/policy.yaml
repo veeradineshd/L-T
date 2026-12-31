@@ -1,0 +1,3 @@
+# Organisation defaults. AI-generation detection is mandatory unless an authorised configuration changes it.
+require_ai_detection: true
+mandatory_modules: [generator_detection, metadata_forensics, rights_radar, identity_consent]
